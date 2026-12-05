@@ -1,0 +1,28 @@
+!includeurl https://raw.githubusercontent.com/sonic-eu/workflows-uml/refs/heads/main/templates/palette.puml
+!includeurl https://raw.githubusercontent.com/sonic-eu/workflows-uml/refs/heads/main/templates/theme.puml
+
+' =====================================================
+' SONIC Marketplace components (D2.2 Table 3-1, group A)
+' Aliases to use in your workflows:
+'   UI   User Interface                 XAI  AI Recommendation Engine
+'   AA   Authentication & Authorisation REG  Tool Registry
+'   TDS  Tool Deployment (Marketplace-side service)
+' =====================================================
+
+SONIC_MARKETPLACE_BOX("SONIC Marketplace")
+
+    PORTAL_BOX("Marketplace Portal")
+        PORTAL_SVC(UI, "User Interface\n(UI)")
+        PORTAL_SVC(XAI, "AI Recommendation\nEngine (XAI)")
+    END_BOX()
+
+    PLATFORM_BOX("Marketplace Platform Services")
+        PLATFORM_SVC(AA, "Authentication &\nAuthorisation (A&A)")
+        PLATFORM_SVC(REG, "Tool Registry")
+    END_BOX()
+
+    BRIDGE_BOX("Tool Deployment")
+        BRIDGE_SVC(TDS, "Tool Deployment\nservice")
+    END_BOX()
+
+END_BOX()

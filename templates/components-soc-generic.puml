@@ -1,0 +1,41 @@
+!includeurl https://raw.githubusercontent.com/sonic-eu/workflows-uml/refs/heads/main/templates/palette.puml
+!includeurl https://raw.githubusercontent.com/sonic-eu/workflows-uml/refs/heads/main/templates/theme.puml
+
+' =====================================================
+' Generic SOC Environment with the SONIC Tool Backbone
+' (D2.2 Table 3-1 groups A and B, group C as a separate box)
+' Aliases to use in your workflows:
+'   TDA   Tool Deployment agent        RT    Container Orchestration Runtime
+'   TOOL  a deployed SONIC tool        TP    Telemetry Parser
+'   SIEM, SOAR                         MI    Monitored Infrastructure
+'   EXT   External Hosted Service
+' Copy this file to use-cases/<name>/components-<name>.puml and rename
+' TOOL to the real tools of the use case (see the README).
+' =====================================================
+
+SOC_ENVIRONMENT_BOX("SOC Environment")
+
+    BACKBONE_BOX("SONIC Tool Backbone")
+        BACKBONE_SVC(TDA, "Tool Deployment\nagent")
+        BACKBONE_SVC(RT, "Container\nOrchestration Runtime")
+        SONIC_TOOL(TOOL, "SONIC\nTool")
+    END_BOX()
+
+    BRIDGE_BOX("SIEM-side plugin")
+        BRIDGE_SVC(TP, "Telemetry\nParser")
+    END_BOX()
+
+    SOC_PLATFORMS_BOX("SOC Platforms")
+        SOC_PLATFORM(SIEM, "SIEM\ncorrelation")
+        SOC_PLATFORM(SOAR, "SOAR\nresponse")
+    END_BOX()
+
+    INFRA_BOX("Monitored Infrastructure")
+        INFRA_ELEMENT(MI, "Endpoints, Network,\nApplications, Identity,\nCloud Services")
+    END_BOX()
+
+END_BOX()
+
+EXTERNAL_BOX("External Hosted Services")
+    EXTERNAL_SVC(EXT, "Hosted\nService")
+END_BOX()
