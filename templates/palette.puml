@@ -1,9 +1,9 @@
 ' =====================================================
 ' SONIC Color Palette
-' Same colour coding as the SONIC High-Level Design figure (D2.1
-' Fig. 4-1, D2.2 Fig. 3-1): teal Marketplace and Tool Backbone, green Portal, blue
-' Platform Services, grey bridges, sand SOC Environment,
-' peach SOC platforms and infrastructure, amber external services.
+' Two colour families: cool for SONIC software, warm for the SOC.
+' Teal Marketplace, Portal and Tool Backbone, blue Platform Services,
+' grey bridges, stone SOC Environment, terracotta SOC platforms,
+' brown Monitored Infrastructure, neutral grey external services.
 ' The fills are light tints of even weight, so that messages stay
 ' readable on every box; the colour is carried by titles and outlines.
 ' =====================================================
@@ -14,56 +14,60 @@
 !define SONIC_TEAL_LIGHT E2F3F5
 
 ' SONIC Marketplace (light teal)
-!define MARKETPLACE_BG DDF0F3
+!define MARKETPLACE_BG D6ECEF
 
-' Marketplace Portal (green)
-!define PORTAL_BG EEF6E7
-!define PORTAL_LINE 62A03F
-!define PORTAL_TEXT 3F7326
+' Marketplace Portal (teal on a near-white tint)
+!define PORTAL_BG F3FAFB
+!define PORTAL_LINE 2FA3B1
+!define PORTAL_TEXT 1B6F7A
 
 ' Marketplace Platform Services (blue)
-!define PLATFORM_BG E9F0FA
-!define PLATFORM_LINE 4577C9
-!define PLATFORM_TEXT 2A5FA3
+!define PLATFORM_BG EEF3FC
+!define PLATFORM_LINE 4A78C8
+!define PLATFORM_TEXT 2F5CA5
 
 ' Bridges: Tool Deployment, Telemetry Parser (grey)
-!define BRIDGE_BG F5F6F7
-!define BRIDGE_LINE 8B939C
-!define BRIDGE_TEXT 5A636D
+!define BRIDGE_BG F7F7F6
+!define BRIDGE_LINE 8D9298
+!define BRIDGE_TEXT 4E545C
 
 ' SONIC Tool Backbone (light teal: SONIC software inside the SOC)
-!define BACKBONE_BG E0F0F2
+!define BACKBONE_BG D6ECEF
 !define BACKBONE_LINE 8FC3CB
 
-' SOC Environment (sand)
-!define SOC_BG FAF2DC
-!define SOC_TEXT 7A5A00
+' SOC Environment (warm stone)
+!define SOC_BG F3EDE3
+!define SOC_TEXT 6B5640
 
-' SOC platforms: SIEM, SOAR (peach)
-!define SOCPLT_BG FADFCF
-!define SOCPLT_LINE B8541A
+' SOC platforms: SIEM, SOAR (terracotta)
+!define SOCPLT_BG FAE6DE
+!define SOCPLT_LINE C2553A
+!define SOCPLT_TEXT A8432B
 
-' Monitored Infrastructure (light peach)
-!define INFRA_BG FCEDE2
-!define INFRA_TEXT B8541A
+' Monitored Infrastructure (light stone, brown)
+!define INFRA_BG FBF6EF
+!define INFRA_LINE A47B52
+!define INFRA_TEXT 7C5A38
 
-' External Hosted Services (amber)
-!define EXTERNAL_BG FBE6AC
-!define EXTERNAL_LINE B08400
+' External Hosted Services (neutral grey: outside the SOC boundary)
+!define EXTERNAL_BG ECEEF1
+!define EXTERNAL_LINE 7C8794
+!define EXTERNAL_TEXT 4B5766
 
 ' Neutral
-!define TEXT_DARK 3F4650
-!define TEXT_MUTED 78808A
-!define LINE_LIGHT CBD2D9
+!define TEXT_DARK 2F3742
+!define TEXT_MUTED 636C78
+!define LINE_LIGHT CBCFD4
 !define NOTE_BG FFFBEA
+!define NOTE_LINE D9B84A
 !define WHITE FFFFFF
 
 ' =====================================================
 ' Data flows (D2.2 Section 3.3) and control plane
 ' Use them on arrows:  A -[#FLOW_F1]> B : ...
 ' =====================================================
-!define FLOW_F1 4E9F3D
-!define FLOW_F2 3B6FD1
-!define FLOW_F3 D63B3B
-!define FLOW_F4 D0701A
+!define FLOW_F1 2E9E4F
+!define FLOW_F2 2F6FE0
+!define FLOW_F3 D8343A
+!define FLOW_F4 E07B12
 !define FLOW_CTRL 4A525C

@@ -6,7 +6,7 @@ The purpose of this library is to be used by all SONIC partners to design sequen
 - Interactions between SONIC actors (Tool Provider, Marketplace Operator, SOC roles) and the Marketplace
 - Interactions between the Marketplace and a SOC Environment (Tool Backbone, SIEM/SOAR, Monitored Infrastructure) or External Hosted Services
 
-Diagrams drawn with the library follow the colour coding of the SONIC architecture figures (D2.1 Fig. 4-1, D2.2 Fig. 3-1): teal for the SONIC Marketplace and the SONIC Tool Backbone, green Marketplace Portal, blue Platform Services, grey bridges, sand SOC Environment, peach SIEM/SOAR and Monitored Infrastructure, amber External Hosted Services.
+Diagrams drawn with the library use two colour families, cool for SONIC software and warm for the SOC: teal for the SONIC Marketplace, its Portal and the SONIC Tool Backbone, blue Platform Services, grey bridges, stone SOC Environment, terracotta SIEM/SOAR, brown Monitored Infrastructure, and neutral grey for the External Hosted Services outside the SOC boundary.
 Component names, actors, interfaces (I1–I9) and data flows (F1–F4) follow D2.2, so a diagram uses the deliverable's vocabulary.
 
 The library is adapted from the [COP-PILOT `workflows-uml` library](https://github.com/cop-pilot-eu/workflows-uml) and keeps the same structure.

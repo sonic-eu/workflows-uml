@@ -95,15 +95,15 @@ skinparam participant<<platform>> {
 }
 skinparam participant<<bridge>> {
     BorderColor #BRIDGE_LINE
-    FontColor #TEXT_DARK
+    FontColor #BRIDGE_TEXT
 }
 skinparam participant<<socplatform>> {
     BorderColor #SOCPLT_LINE
-    FontColor #SOCPLT_LINE
+    FontColor #SOCPLT_TEXT
 }
 skinparam participant<<external>> {
     BorderColor #EXTERNAL_LINE
-    FontColor #SOC_TEXT
+    FontColor #EXTERNAL_TEXT
 }
 skinparam collections<<tool>> {
     BackgroundColor #WHITE
@@ -111,7 +111,7 @@ skinparam collections<<tool>> {
     FontColor #SONIC_TEAL_DARK
 }
 skinparam collections<<infra>> {
-    BorderColor #INFRA_TEXT
+    BorderColor #INFRA_LINE
     FontColor #INFRA_TEXT
 }
 
@@ -126,7 +126,7 @@ skinparam SequenceGroupBorderColor #SONIC_TEAL
 skinparam SequenceGroupFontColor #TEXT_DARK
 skinparam SequenceGroupHeaderFontColor #SONIC_TEAL_DARK
 skinparam NoteBackgroundColor #NOTE_BG
-skinparam NoteBorderColor #EXTERNAL_LINE
+skinparam NoteBorderColor #NOTE_LINE
 skinparam NoteFontColor #TEXT_DARK
 skinparam LegendBackgroundColor #WHITE
 skinparam LegendBorderColor #LINE_LIGHT
@@ -148,7 +148,7 @@ box "<color:#SOC_TEXT>$name</color>" #SOC_BG
 !endprocedure
 
 !unquoted procedure EXTERNAL_BOX($name="External Hosted Services")
-box "<color:#SOC_TEXT>$name</color>\n<size:12><color:#TEXT_MUTED>outside the SOC boundary</color></size>" #EXTERNAL_BG
+box "<color:#EXTERNAL_TEXT>$name</color>\n<size:12><color:#TEXT_MUTED>outside the SOC boundary</color></size>" #EXTERNAL_BG
 !endprocedure
 
 ' =====================================================
@@ -171,7 +171,7 @@ box "<color:#SONIC_TEAL_DARK>$name</color>" #BACKBONE_BG
 !endprocedure
 
 !unquoted procedure SOC_PLATFORMS_BOX($name="SOC Platforms")
-box "<color:#SOCPLT_LINE>$name</color>" #SOCPLT_BG
+box "<color:#SOCPLT_TEXT>$name</color>" #SOCPLT_BG
 !endprocedure
 
 !unquoted procedure INFRA_BOX($name="Monitored Infrastructure")
